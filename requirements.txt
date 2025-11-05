@@ -1,0 +1,5 @@
+# Enflasyon ve Yatırım Takip Sistemi
+# Python 3.11+
+
+# Standart kütüphane kullanıldığı için ek paket gerekli değil
+# Ancak Python 3.11 veya üzeri gereklidir
